@@ -6,7 +6,8 @@
 ## **03/02/2023 : Meeting 2**
 1.สรุปภาพรวมของสถาปัตยกรรมที่ใช้ลองเล่นลูกเล่นต่างๆใน aws\
 2.แบ่งการทำงานสิ่งที่ต้องทำ\
-3.ออกแบบ UX/UI ของงาน
+3.ออกแบบ UX/UI ของงาน\
+https://www.figma.com/file/5jlu6JvK44wWF1kIvLCJSl?
 
 ![Screenshot 2023-03-06 223323](https://user-images.githubusercontent.com/123469106/223156428-92523339-24ab-4301-a32d-12189a272a7e.png)
 
