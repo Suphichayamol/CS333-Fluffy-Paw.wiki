@@ -10,7 +10,7 @@
 ### **เหตุผลที่เลือกแต่ละบริการ**
 S3 Bucket - \
 Amazon EC2 - \
-RDS - \
+RDS - 
 
 
 # **Daily scum**
