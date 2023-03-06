@@ -8,9 +8,9 @@
 2.แบ่งการทำงานสิ่งที่ต้องทำ\
 3.ออกแบบ UX/UI ของงาน
 ### **เหตุผลที่เลือกแต่ละบริการ**
-S3 Bucket -
-Amazon EC2 - 
-RDS -
+S3 Bucket - \
+Amazon EC2 - \
+RDS - \
 
 
 # **Daily scum**
