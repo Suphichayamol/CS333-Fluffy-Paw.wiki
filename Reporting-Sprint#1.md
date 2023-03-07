@@ -9,7 +9,7 @@
 3.ออกแบบ UX/UI ของงาน\
 https://www.figma.com/file/5jlu6JvK44wWF1kIvLCJSl?
 
-![Screenshot 2023-03-06 223323](https://user-images.githubusercontent.com/123469106/223156428-92523339-24ab-4301-a32d-12189a272a7e.png)
+![Screenshot 2023-03-06 223323](https://user-images.githubusercontent.com/123469106/223321067-0a5167ab-4921-4380-922d-7dad605fa853.png)
 
 #### **Responsible person**
 ศักย์ศรณ์ วัฒนสิทธิ์ รับผิดชอบในส่วนการสร้างหน้าแรกของเว็บแปพลิเคชัน fluffy pawn ด้วย html, css\
