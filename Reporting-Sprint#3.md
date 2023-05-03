@@ -21,7 +21,7 @@ Back-end
 * [X] 3.สรุปได้ว่าสถาปัตยกรรมที่ต้องใช้งานใน sprint 3 มีดังต่อไปนี้ ได้แก่ RDS S3 EC2 DOCKER IAM\
 ![OUR DEPLOYMENT ARCHITECTURE](https://user-images.githubusercontent.com/123469106/235939435-88285617-e9e0-4bf0-9c7e-f0587575e949.png)
 โดย\
--RDS ใช้ \
+-RDS ใช้เป็น Database\
 -S3 ใช้เป็นที่เก็บรูปสำหรับ USER ที่ทำการอัพโหลดรูปขึ้นมา\
 -EC2 \
 -DOCKER เป็นตัวสร้าง IMAGE และรัน Container บน EC2 ที่ดึงมาจาก GITHUB\
