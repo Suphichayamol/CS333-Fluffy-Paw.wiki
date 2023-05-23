@@ -18,4 +18,5 @@
 * [X] 2.push file ลง github
 * [X] 3.จัดเตรียม demo เพื่อใช้พรีเซ้น
 https://www.youtube.com/watch?v=Rmgm5Vqp_ks
+https://cdn.discordapp.com/attachments/1067419895748378624/1110292758826078329/fluffypaws.pdf
 
