@@ -17,4 +17,5 @@
 * [X] 1.สรุปงานที่ทำ
 * [X] 2.push file ลง github
 * [X] 3.จัดเตรียม demo เพื่อใช้พรีเซ้น
+https://www.youtube.com/watch?v=Rmgm5Vqp_ks
 
